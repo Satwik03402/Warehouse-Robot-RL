@@ -1,0 +1,27 @@
+{
+  "name": "warehouse3",
+  "title": "Three-robot warehouse (16x12, 24 shelf cells)",
+  "source": "warehouse/layout.py LAYOUT",
+  "note": "Two robots exchange opposite corners; a third crosses from the upper left to the lower right. Goals remove robots from the grid.",
+  "expected_free_cells": 168,
+  "grid": [
+    "................",
+    "................",
+    ".....##...##....",
+    ".....##...##....",
+    ".....##...##....",
+    "................",
+    "................",
+    ".....##...##....",
+    ".....##...##....",
+    ".....##...##....",
+    "................",
+    "................"
+  ],
+  "walls": [],
+  "agents": [
+    {"start": [1, 1], "goal": [14, 10]},
+    {"start": [14, 10], "goal": [1, 1]},
+    {"start": [1, 10], "goal": [14, 1]}
+  ]
+}
