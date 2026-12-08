@@ -18,7 +18,7 @@ from marl.arena import MultiRobotEnv
 from marl.grid import Grid
 from marl.replay import load_run, rollout
 
-ROBOT = [(42, 120, 214), (235, 104, 52)]
+ROBOT = [(42, 120, 214), (235, 104, 52), (151, 85, 204), (27, 175, 122)]
 SURFACE, FREE, SHELF, LINE = (252, 252, 251), (255, 255, 255), (61, 61, 58), (228, 227, 223)
 INK, INK2, RING, BAD = (11, 11, 11), (82, 81, 78), (27, 175, 122), (227, 73, 72)
 LABELS = {'indep': 'Indep (own cell only)', 'js': 'JS (full joint state)', 'cq': 'CQ-learning'}

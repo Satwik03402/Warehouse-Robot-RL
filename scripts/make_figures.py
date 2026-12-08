@@ -25,7 +25,7 @@ from marl.grid import Grid  # noqa: E402
 
 COLORS = {'indep': '#2a78d6', 'js': '#eb6834', 'cq': '#1baf7a'}   # fixed categorical order
 LABELS = {'indep': 'Indep', 'js': 'JS', 'cq': 'CQ'}
-ROBOT_COLORS = ['#2a78d6', '#eb6834']
+ROBOT_COLORS = ['#2a78d6', '#eb6834', '#9755cc', '#1baf7a']
 INK, INK2, MUTED, GRID_INK, SURFACE = '#0b0b0b', '#52514e', '#8a8984', '#e4e3df', '#fcfcfb'
 HEAT = LinearSegmentedColormap.from_list('heat', ['#eaf2fc', '#2a78d6', '#0d2f5c'])  # one hue, light -> dark
 
